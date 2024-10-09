@@ -35,10 +35,10 @@ Raspberry Pi 5 Model B, 8 GB RAM
 
 ### Summary
 The runs, for demonstration purposes, were conducted using
-* Python script
-* Command Line Interface, CLI
+* Python script, helloyolo11.py
+* Command Line Interface, CLI, helloyolo11.sh
 
-The code for both sets of runs was identical to that published by Ultralytics.
+The code for both sets of runs was identical to that published by Ultralytics. This repository retains both sets as source code.
 
 #### Python Script
 All timings are expressed in milliseconds
