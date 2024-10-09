@@ -41,7 +41,7 @@ The runs, for demonstration purposes, were conducted using
 The code for both sets of runs was identical to that published by Ultralytics. This repository retains both sets as source code.
 
 #### Python Script
-All timings are expressed in milliseconds
+All timings are expressed in milliseconds. The only change to the script for the runs was the model name that is tabulated below without the filetype extension (_viz._ **pt** for pretrained)
 | Model | Preprocess | Inference | Postprocess | Detections |
 |-------|------------|-----------|-------------|------------|
 | yolov8n | 7.8 | 672.2 | 4.5 | 4 persons, 1 bus, 1 stop sign |
