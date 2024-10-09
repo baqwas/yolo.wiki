@@ -1,5 +1,5 @@
 # Introduction
-In computer vision processing, the first phase culminates with detection of objects in the input. This processing results in the prediction, or inference, of the objects. In YOLO terminology, this phase is the **Predict** mode. The processing speed intrinsic to algorithms used is well suited for real-time analysis of data from diverse sources, such as:
+In computer vision processing, the first phase culminates with detection of objects in the input. This processing results in the prediction, or inference, of the objects. In YOLO terminology, this phase is the **Predict** mode. The processing speed intrinsic to the algorithms used is well suited for real-time analysis of data from diverse sources, such as:
 * Monitoring
 * Manufacturing
 * Sports
@@ -13,4 +13,10 @@ The key benefits of the Predict mode in YOLO are:
 
 It is not eye candy!
 # Features
-YOLO is 
+YOLO supports:
+* Diverse data sources
+* Batch processing
+* Streaming
+* API for 3rd party integration: see Roboflow
+
+## Data Sources
