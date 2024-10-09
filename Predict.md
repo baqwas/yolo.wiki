@@ -51,9 +51,10 @@ All timings are expressed in milliseconds. The only change to the script for the
 | yolo11x | 7.0 | 7,559.8 | 31.8 | 4 persons, 1 bus |
 
 #### CLI
-The basic command for predict is:
-`yolo detect predict model=yolo11x.pt source='https://ultralytics.com/images/bus.jpg'`
+The basic command for predict is: 
+`yolo detect predict model=yolo11x.pt source='https://ultralytics.com/images/bus.jpg'` 
 
+Alternatively, for comparison purposes, all models were run in a single bash script file. 
 (venv) chowkidar@raspbari42:~/PycharmProjects/yolov11/predict $ ./helloyolo11.sh
 
 | Model | Preprocess | Inference | Postprocess | Detections |
