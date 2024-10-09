@@ -17,7 +17,7 @@ YOLO supports:
 * Diverse data sources
 * Batch processing
 * Streaming
-* API for 3rd party integration: see Roboflow
+* API for 3rd party integration: see [Roboflow](https://roboflow.com/)
 
 ## Data Sources
 
