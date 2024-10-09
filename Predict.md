@@ -45,10 +45,21 @@ All timings are expressed in milliseconds
 | Model | Preprocess | Inference | Postprocess | Detections |
 |-------|------------|-----------|-------------|------------|
 | yolov8n | 7.8 | 672.2 | 4.5 | 4 persons, 1 bus, 1 stop sign |
-| yolo11n | 10.8 | 555.4 | 27.2 | 4 persons, 1 bus, 1 stop sign |
 | yolo11s | 7.3 | 1,141.0 | 1.9 | 4 persons, 1 bus |
 | yolo11m | 6.7 | 2,952.1 | 1.9 | 4 persons, 1 bus |
 | yolo11l | 6.7 | 3,903.0 | 2.5 | 4 persons, 1 bus |
 | yolo11x | 7.0 | 7,559.8 | 31.8 | 4 persons, 1 bus |
 
 #### CLI
+
+(venv) chowkidar@raspbari42:~/PycharmProjects/yolov11/predict $ ./helloyolo11.sh
+
+| Model | Preprocess | Inference | Postprocess | Detections |
+|-------|------------|-----------|-------------|------------|
+| yolov8n | 6.8 | 460.7 | 1.9 | 4 persons, 1 bus, |
+| yolo11s | 6.6 | 1,087.1 | 1.9 | 4 persons, 1 bus |
+| yolo11m | 6.4 | 2,923.9 | 2.0 | 4 persons, 1 bus |
+| yolo11l | 6.4 | 3,637.1 | 2.0 | 4 persons, 1 bus |
+| yolo11x | 6.6 | 7,288.3 | 2.1 | 4 persons, 1 bus |
+ 
+
