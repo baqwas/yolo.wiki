@@ -20,3 +20,35 @@ YOLO supports:
 * API for 3rd party integration: see Roboflow
 
 ## Data Sources
+
+# Test
+## Hello YOLO
+
+### Results
+
+#### Image
+Source [bus.jpg](https://ultralytics.com/images/bus.jpg)
+Shape (1, 3, 640, 480): 640 x 480 pixels resolution, RGB channels, single image
+
+#### Platform
+Raspberry Pi 5 Model B, 8 GB RAM
+
+### Summary
+The runs, for demonstration purposes, were conducted using
+* Python script
+* Command Line Interface, CLI
+
+The code for both sets of runs was identical to that published by Ultralytics.
+
+#### Python Script
+All timings are expressed in milliseconds
+| Model | Preprocess | Inference | Postprocess | Detections |
+|-------|------------|-----------|-------------|------------|
+| yolov8n | 7.8 | 672.2 | 4.5 | 4 persons, 1 bus, 1 stop sign |
+| yolo11n | 10.8 | 555.4 | 27.2 | 4 persons, 1 bus, 1 stop sign |
+| yolo11s | 7.3 | 1,141.0 | 1.9 | 4 persons, 1 bus |
+| yolo11m | 6.7 | 2,952.1 | 1.9 | 4 persons, 1 bus |
+| yolo11l | 6.7 | 3,903.0 | 2.5 | 4 persons, 1 bus |
+| yolo11x | 7.0 | 7,559.8 | 31.8 | 4 persons, 1 bus |
+
+#### CLI
