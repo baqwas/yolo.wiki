@@ -51,7 +51,7 @@ All timings are expressed in milliseconds. The only change to the script for the
 | yolo11x | 7.0 | 7,559.8 | 31.8 | 4 persons, 1 bus |
 
 #### CLI
-The basic command for predict is: 
+The basic command for predict using the experimental pretrained model, yolo11x.pt, is: 
 
 ```
 yolo detect predict model=yolo11x.pt source='https://ultralytics.com/images/bus.jpg'
