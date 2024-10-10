@@ -66,7 +66,7 @@ Alternatively, for comparison purposes, all models were run in a single bash scr
 
 | Model | Preprocess | Inference | Postprocess | Detections |
 |-------|------------|-----------|-------------|------------|
-| yolov8n | 6.8 | 460.7 | 1.9 | 4 persons, 1 bus, |
+| yolov8n | 11.2 | 874.8 | 3.3 | 4 persons, 1 bus, 1 stop sign |
 | yolo11n | 6.8 | 460.7 | 1.9 | 4 persons, 1 bus, |
 | yolo11s | 6.6 | 1,087.1 | 1.9 | 4 persons, 1 bus |
 | yolo11m | 6.4 | 2,923.9 | 2.0 | 4 persons, 1 bus |
