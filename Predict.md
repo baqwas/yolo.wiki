@@ -6,10 +6,10 @@ In computer vision processing, the first phase culminates with detection of obje
 * Safety
 # Benefits
 The key benefits of the Predict mode in YOLO are:
-* Flexibility: a very wide range of input data sources are supported
-* Responsiveness: the real-time performance of the solutions
-* User friendliness: one can truly hit the ground running with the starter examples in Python and CLI not just for evaluation but for deployment too
-* Customization: a very rich set of parameters are available to refine the output of the results for analysis and display
+* _Flexibility_: a very wide range of input data sources are supported
+* _Responsiveness_: the real-time performance of the solutions
+* _User friendliness_: one can truly hit the ground running with the starter examples in Python and CLI not just for evaluation but for deployment too
+* _Customization_: a very rich set of parameters are available to refine the output of the results for analysis and display
 
 It is not eye candy!
 # Features
@@ -23,6 +23,11 @@ YOLO supports:
 
 # Test
 ## Hello YOLO
+This example is a no-frills demonstration to ensure that the installation of YOLO11 and supporting packages work as expected. The simplest example requires only three statements:
+* Import the Ultralytics package (for YOLO interfaces)
+* Select a pre-trained model (from Ultralytics)
+* Perform the basic detection and inference using an image
+ * Any image with potential objects whose labels exist in COCO work best, but the [bus.jpg](https://ultralytics.com/images/bus.jpg) image is best to get a feel of the processing elapsed times
 
 ### Results
 
@@ -31,7 +36,10 @@ Source [bus.jpg](https://ultralytics.com/images/bus.jpg)
 Shape (1, 3, 640, 480): 640 x 480 pixels resolution, RGB channels, single image
 
 #### Platform
-Raspberry Pi 5 Model B, 8 GB RAM
+* Raspberry Pi 5 Model B Rev 1.0
+* 
+* 4 GB RAM
+* Debian GNU/Linux 12 (bookworm) aarch64
 
 ### Summary
 The runs, for demonstration purposes, were conducted using
