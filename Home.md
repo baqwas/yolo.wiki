@@ -1,8 +1,8 @@
-Welcome to the yolov11 wiki!
+Welcome to the yolo11 wiki!
 
-The purpose of this wiki is to record the self-paced learning exercises on YOLOv11 using the documentation from the corresponding Ultralytics [website](https://docs.ultralytics.com/models/yolo11/).
+The purpose of this wiki is to record the self-paced learning exercises on YOLO11 using the documentation from the corresponding Ultralytics [website](https://docs.ultralytics.com/models/yolo11/).
 
-The exercises will focus on the key tasks supported by YOLOv11 including but not limited to:
+The exercises will focus on the key tasks supported by YOLO11 including but not limited to:
 
 * [Object Detection](https://docs.ultralytics.com/tasks/detect/)
 * Instance Segmentation
