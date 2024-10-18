@@ -5,16 +5,16 @@ The detector marks each detected object with the following results:
 * labels
 * confidence score
 
-YOLOv11 relies on models to perform the detection. These models are pretrained using the Common Object in COntext ([COCO](https://github.com/ultralytics/ultralytics/blob/main/ultralytics/cfg/datasets/coco.yaml)) dataset.
+YOLO11 relies on models to perform the detection. These models are pretrained using the Common Object in COntext ([COCO](https://github.com/ultralytics/ultralytics/blob/main/ultralytics/cfg/datasets/coco.yaml)) dataset.
 
 # Models
-The basic models in YOLOv11 for object detection are:
+The basic models in YOLO11 for object detection are:
 
 | Model | Advantages | Disadvantages |
 |-------|------------|---------------|
-| YOLOv11n |         |               |
-| YOLOv11s |         |               |
-| YOLOv11m |         |               |
-| YOLOv11l |         |               |
-| YOLOv11x |         |               |
+| YOLO11n |         |               |
+| YOLO11s |         |               |
+| YOLO11m |         |               |
+| YOLO11l |         |               |
+| YOLO11x |         |               |
 
