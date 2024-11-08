@@ -27,8 +27,5 @@ A class for storing and manipulating inference results. This class encapsulates 
 | [save](https://docs.ultralytics.com/reference/engine/results/#ultralytics.engine.results.Results.save) | Saves annotated results to file |
 | [verbose](https://docs.ultralytics.com/reference/engine/results/#ultralytics.engine.results.Results.verbose) | Returns a log string for each task, detailing detections and classifications |
 | [save_txt](https://docs.ultralytics.com/reference/engine/results/#ultralytics.engine.results.Results.save_txt) | Saves detection results to a text file |
-| [save_crop](https://docs.ultralytics.com/reference/engine/results/#ultralytics.engine.results.Results.save_crop) | Saves cropped detection images |  
-
-[tojson](https://docs.ultralytics.com/reference/engine/results/#ultralytics.engine.results.Results.tojson)	
-
-Converts detection results to JSON format.
+| [save_crop](https://docs.ultralytics.com/reference/engine/results/#ultralytics.engine.results.Results.save_crop) | Saves cropped detection images |
+| [tojson](https://docs.ultralytics.com/reference/engine/results/#ultralytics.engine.results.Results.tojson)  | Converts detection results to JSON format |  
