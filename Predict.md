@@ -29,7 +29,8 @@ This example is a no-frills demonstration to ensure that the installation of YOL
 * Perform the basic detection and inference using an image
  * Any image with potential objects whose labels exist in COCO work best, but the [bus.jpg](https://ultralytics.com/images/bus.jpg) image is best to get a feel of the processing elapsed times
 
-### Results
+### [Results](https://github.com/baqwas/yolo11/wiki/Results)
+The results from model inference are returned in the Results object.
 
 #### Image
 Source [bus.jpg](https://ultralytics.com/images/bus.jpg)
