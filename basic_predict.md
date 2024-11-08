@@ -9,17 +9,20 @@ This Python script performs the following steps:
 * Specifies the input data for object inference
 * Returns the results after processing by YOLO11  
 #### boxes  
-
+A Boxes object containing the detection bounding boxes.  
 #### masks  
-
+A Masks object containing the detection masks.  
 #### keypoints  
-
+A Keypoints object containing detected keypoints for each object.  
 #### probs  
-
+A Probs object containing probabilities of each class for classification task.  
+5 - bus  
+0 - person  
 #### obb  
-
+An OBB object containing oriented bounding boxes.  
 #### names
 The labels used in Common Object in Context, [COCO](https://docs.ultralytics.com/datasets/detect/coco/), to classify the images. Note that the index starts at zero.  
+{0: 'person', ... 79: 'toothbrush'}    
 ### ENVIRONMENT  
 A list of all environment variables that affect the program or function and how they affect it.  
 ### FILES  
@@ -40,10 +43,12 @@ n/a
 armw  
 ### SEE ALSO  
 [Model Prediction with Ultralytics YOLO](https://docs.ultralytics.com/modes/predict/)  
+[ultralytics/engine/results.py](https://docs.ultralytics.com/reference/engine/results/)  
 ### OPTIONS  
 A description of the command-line options accepted by a program and how they change its behavior. 
 ### EXIT STATUS  
-n/a  
+The normal termination message for the script is:  
+Process finished with exit code 0   
 ### LIBRARY
 * Python packages:  
  * os - operating system functions (used here to split fully qualifed filenames)  
