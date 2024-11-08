@@ -8,6 +8,18 @@ This Python script performs the following steps:
 * Defines the pretrained model for object inference
 * Specifies the input data for object inference
 * Returns the results after processing by YOLO11  
+#### boxes  
+
+#### masks  
+
+#### keypoints  
+
+#### probs  
+
+#### obb  
+
+#### names
+The labels used in Common Object in Context, [COCO](https://docs.ultralytics.com/datasets/detect/coco/), to classify the images. Note that the index starts at zero.  
 ### ENVIRONMENT  
 A list of all environment variables that affect the program or function and how they affect it.  
 ### FILES  
@@ -33,7 +45,8 @@ A description of the command-line options accepted by a program and how they cha
 ### EXIT STATUS  
 n/a  
 ### LIBRARY
-* Python package:
+* Python packages:  
+ * os - operating system functions (used here to split fully qualifed filenames)  
  * Ultralytics - YOLOv8 or later
 * Python interpreter - 3.11 or later  
 ### ERRORS 
