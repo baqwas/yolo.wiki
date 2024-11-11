@@ -1,7 +1,7 @@
 ### NAME  
-helloyolo11.py - run a YOLO11 example in the spirit of the classic Hello World example  
+count_regions.py - run a YOLO11 example in the spirit of the classic Hello World example  
 ### SYNOPSIS  
-**`python helloyolo11.py`**  
+**`python count_regions.py`**  
 ### DESCRIPTION  
 This Python script performs the following steps:
 * Imports the Ultralytics YOLO package
@@ -75,6 +75,6 @@ This script uses a recorded video file. If a real-time video source is used then
  * Ultralytics - solutions
 * Python interpreter - 3.11 or later  
 ### ERRORS 
-n/a  
+The scrpt will not proceed to the calculation of the distance if the input video source file is inaccessible.  
 ### VERSIONS  
 There are no explicit versions of this script. The repository contains trackable commits, pushes and merges.  
