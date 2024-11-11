@@ -17,6 +17,9 @@ A description of any standards or conventions that relate to the function or com
 ### HISTORY  
 Adapted from the Ultralytics website.  
 ### NOTES  
+#### User Interactions  
+* Mouse left-click will draw points between successive selections  
+* Mouse right-click will delete all drawn points  
 #### VideoWriter_fourcc
 A FourCC code is a 4-byte code used to specify the video codec. It's a crucial parameter when initializing a VideoWriter object in OpenCV.
 ##### Purpose
@@ -51,13 +54,14 @@ The best codec for your application depends on several factors, including:
 * _Required Compression Ratio_: A higher compression ratio results in smaller file sizes but may impact quality
 * _Compatibility_: Ensure the chosen codec is supported by your target devices and platforms
 * _Real-time Requirements_: Some codecs are more computationally intensive than others  
-
+#### 2D Distance Calculation
+Since the bounding boxes are limited to 2D space, this method cannot calculate the accurate distance between the detected objects owing to the absence of data in the third dimension real-world space.  
 ### CAVEATS  
 n/a  
 ### BUGS  
 n/a  
 ### EXAMPLES  
-`$ python helloyolo11.py`    
+`$ python count_region.py`    
 ### AUTHORS  
 armw  
 ### SEE ALSO  
@@ -65,10 +69,10 @@ armw
 ### OPTIONS  
 A description of the command-line options accepted by a program and how they change its behavior. 
 ### EXIT STATUS  
-n/a  
+This script uses a recorded video file. If a real-time video source is used then minor modifications to the script will be necessary to permit a graceful exit from processing.    
 ### LIBRARY
 * Python package:
- * Ultralytics - YOLOv8 or later
+ * Ultralytics - solutions
 * Python interpreter - 3.11 or later  
 ### ERRORS 
 n/a  
