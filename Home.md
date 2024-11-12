@@ -1,5 +1,5 @@
-Welcome to the yolo11 wiki!
-
+# Welcome to the yolo11 wiki!  
+## Introduction  
 The purpose of this wiki is to record the self-paced learning exercises on YOLO11 using the documentation from the corresponding Ultralytics [website](https://docs.ultralytics.com/models/yolo11/).
 
 The exercises will focus on the key tasks supported by YOLO11 including but not limited to:
@@ -10,10 +10,13 @@ The exercises will focus on the key tasks supported by YOLO11 including but not 
 * Pose Estimation
 * Oriented Object Detection
 * Solutions  
-  * Analytics
+  * [Analytics](https://docs.ultralytics.com/guides/analytics/#visual-samples)
   * Distance Calculation
+  
+## Examples  
 
-# Acknowledgments
+# Acknowledgments  
+I definitely owe a debt of gratitude to Glenn et al. not just for making YOLO++ available but also for making sure that the documentation covers the basic to help _newbies_ like me to hit the ground running. Ultralytics support is exemplary - fast response, focussed and, above all, enables us to carry on _YOLOing_.
 @software{yolo11_ultralytics,
   author = {Glenn Jocher and Jing Qiu},
   title = {Ultralytics YOLO11},
