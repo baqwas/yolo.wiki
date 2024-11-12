@@ -13,9 +13,9 @@ The exercises will focus on the key tasks supported by YOLO11 including but not 
   * [Analytics](https://docs.ultralytics.com/guides/analytics/#visual-samples)
   * Distance Calculation
   
-## Examples  
-* [Predict  ](https://github.com/baqwas/yolo11/wiki/Predict)
-  * [basic_predict.py  ](https://github.com/baqwas/yolo11/wiki/basic_predict)
+## [Examples  ](https://github.com/baqwas/yolo11/wiki/Examples)  
+* [Predict](https://github.com/baqwas/yolo11/wiki/Predict)  
+  * [basic_predict.py](https://github.com/baqwas/yolo11/wiki/basic_predict)  
   * [cls_predict.py]()  
   * [count_predict.py]()  
   * [helloyolo11.py](https://github.com/baqwas/yolo11/wiki/helloyolo11)  
@@ -27,9 +27,9 @@ The exercises will focus on the key tasks supported by YOLO11 including but not 
   * [seg_predict.py]()  
   * [thread_predict.py]()  
 * Solutions  
-  * [analytics.py]()
-  * [count_region.py](https://github.com/baqwas/yolo11/wiki/count_region.py)
-  * [dist_calc.py](https://github.com/baqwas/yolo11/wiki/dist_calc.py)
+  * [analytics.py]()  
+  * [count_region.py](https://github.com/baqwas/yolo11/wiki/count_region.py)  
+  * [dist_calc.py](https://github.com/baqwas/yolo11/wiki/dist_calc.py)  
 
 # Acknowledgments  
 I definitely owe a debt of gratitude to Glenn et al. for not just for making YOLO++ available but also for making sure that the documentation covers the basic to help _newbies_ like me to hit the ground running. Ultralytics support is exemplary - fast response, focussed and, above all, enables us to carry on _YOLOing_.  
