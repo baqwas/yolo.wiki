@@ -14,7 +14,7 @@ The exercises will focus on the key tasks supported by YOLO11 including but not 
   * Distance Calculation
   
 ## Examples  
-* Predict  
+* [Predict  ](https://github.com/baqwas/yolo11/wiki/Predict)
   * [basic_predict.py  ](https://github.com/baqwas/yolo11/wiki/basic_predict)
   * [cls_predict.py]()  
   * [count_predict.py]()  
