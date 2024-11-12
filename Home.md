@@ -16,7 +16,7 @@ The exercises will focus on the key tasks supported by YOLO11 including but not 
 ## Examples  
 
 # Acknowledgments  
-I definitely owe a debt of gratitude to Glenn et al. not just for making YOLO++ available but also for making sure that the documentation covers the basic to help _newbies_ like me to hit the ground running. Ultralytics support is exemplary - fast response, focussed and, above all, enables us to carry on _YOLOing_.
+I definitely owe a debt of gratitude to Glenn et al. not just for making YOLO++ available but also for making sure that the documentation covers the basic to help _newbies_ like me to hit the ground running. Ultralytics support is exemplary - fast response, focussed and, above all, enables us to carry on _YOLOing_.  
 @software{yolo11_ultralytics,
   author = {Glenn Jocher and Jing Qiu},
   title = {Ultralytics YOLO11},
