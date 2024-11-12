@@ -9,6 +9,9 @@ The exercises will focus on the key tasks supported by YOLO11 including but not 
 * Image Classification
 * Pose Estimation
 * Object Oriented Detection
+* Solutions
+ * Analytics
+ * Distance Calculation
 
 # Acknowledgments
 @software{yolo11_ultralytics,
