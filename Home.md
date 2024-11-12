@@ -28,7 +28,7 @@ The exercises will focus on the key tasks supported by YOLO11 including but not 
   * [thread_predict.py]()  
 * Solutions  
   * [analytics.py]()
-  * [count_regions.py]()
+  * [count_region.py](https://github.com/baqwas/yolo11/wiki/count_region.py)
   * [dist_calc.py]()
 
 # Acknowledgments  
