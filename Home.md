@@ -32,7 +32,7 @@ The exercises will focus on the key tasks supported by YOLO11 including but not 
   * [dist_calc.py](https://github.com/baqwas/yolo11/wiki/dist_calc.py)  
 
 # Acknowledgments  
-I definitely owe a debt of gratitude to Glenn et al. for not just for making YOLO++ available but also for making sure that the documentation covers the basic to help _newbies_ like me to hit the ground running. Ultralytics support is exemplary - fast response, focussed and, above all, enables us to carry on _YOLOing_.  
+I definitely owe a debt of gratitude to Glenn et al. for not just for making YOLO++ available but also for making sure that the documentation covers the **basics** to help _newbies_ like me to hit the ground running. Ultralytics support is exemplary - fast response, focussed and, above all, enables us to carry on _YOLOing_.  
 @software{yolo11_ultralytics,
   author = {Glenn Jocher and Jing Qiu},
   title = {Ultralytics YOLO11},
