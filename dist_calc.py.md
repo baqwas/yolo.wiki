@@ -8,6 +8,7 @@ This Python script performs the following steps:
 * Defines the video source and recording data  
 * Processes each frame from the video source  
 * Uses the method in the solutions package to estimate the distance between the centroids of the bounding boxes  
+Click on any two bounding boxes with Left Mouse click for distance calculation  
 ### ENVIRONMENT  
 A list of all environment variables that affect the program or function and how they affect it.  
 ### FILES  
@@ -51,17 +52,27 @@ int main() {
 ##### Choosing the Right Codec:  
 The best codec for your application depends on several factors, including:
 * _Desired Video Quality_: Higher quality often requires larger file sizes.
-* _Required Compression Ratio_: A higher compression ratio results in smaller file sizes but may impact quality
+* _Required Compression Ratio_: A higher compression ratio results in smaller file sizes, but may impact quality
 * _Compatibility_: Ensure the chosen codec is supported by your target devices and platforms
 * _Real-time Requirements_: Some codecs are more computationally intensive than others  
 #### 2D Distance Calculation
-Since the bounding boxes are limited to 2D space, this method cannot calculate the accurate distance between the detected objects owing to the absence of data in the third dimension real-world space.  
+Since the bounding boxes are limited to 2D space, this method cannot calculate the accurate distance between the detected objects owing to the absence of data in the third dimension real-world space. 
+#### Advantages of Distance Calculation  
+- _Localization_ [Precision](https://www.ultralytics.com/glossary/precision): Enhances accurate spatial positioning in [computer vision](https://www.ultralytics.com/glossary/computer-vision-cv) tasks  
+- _Size Estimation_: Allows estimation of object size for better contextual understanding  
+- _Scene Understanding_: Enhances 3D scene comprehension, aiding improved decision-making in applications like autonomous driving and surveillance.  
+#### Arguments  
+Name | Type | Default | Description  
+-- | -- | -- | --  
+model | str | None | Path to Ultralytics YOLO Model File  
+line_width | int | 2 | Line thickness for bounding boxes  
+show | bool | False | Flag to control whether to display the video stream  
 ### CAVEATS  
 n/a  
 ### BUGS  
 n/a  
 ### EXAMPLES  
-`$ python count_region.py`    
+`$ python dist_calc.py`    
 ### AUTHORS  
 armw  
 ### SEE ALSO  
