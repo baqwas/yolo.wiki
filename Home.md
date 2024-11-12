@@ -14,9 +14,25 @@ The exercises will focus on the key tasks supported by YOLO11 including but not 
   * Distance Calculation
   
 ## Examples  
+* Predict  
+  * basic_predict.py  
+  * cls_predict.py  
+  * count_predict.py  
+  * helloyolo11.py  
+  * helloyolo11.sh  
+  * image_predict.py  
+  * obb_predict.py  
+  * plot_predict.py  
+  * pose_predict.py  
+  * seg_predict.py  
+  * thread_predict.py  
+* Solutions  
+  * analytics.py
+  * count_regions.py
+  * dist_calc.py
 
 # Acknowledgments  
-I definitely owe a debt of gratitude to Glenn et al. not just for making YOLO++ available but also for making sure that the documentation covers the basic to help _newbies_ like me to hit the ground running. Ultralytics support is exemplary - fast response, focussed and, above all, enables us to carry on _YOLOing_.  
+I definitely owe a debt of gratitude to Glenn et al. for not just for making YOLO++ available but also for making sure that the documentation covers the basic to help _newbies_ like me to hit the ground running. Ultralytics support is exemplary - fast response, focussed and, above all, enables us to carry on _YOLOing_.  
 @software{yolo11_ultralytics,
   author = {Glenn Jocher and Jing Qiu},
   title = {Ultralytics YOLO11},
