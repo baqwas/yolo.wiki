@@ -15,7 +15,7 @@ A Masks object containing the detection masks.
 #### keypoints  
 A Keypoints object containing detected keypoints for each object.  
 #### probs  
-A Probs object containing probabilities of each class for classification task.  
+A Probs object containing probabilities of each class for classification task. The labels are from COCO:
 5 - bus  
 0 - person  
 #### obb  
