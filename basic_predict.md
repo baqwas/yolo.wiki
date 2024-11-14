@@ -15,11 +15,11 @@ A Masks object containing the detection masks.
 #### keypoints  
 A Keypoints object containing detected keypoints for each object.  
 #### probs  
-A Probs object containing probabilities of each class for classification task. The labels are from COCO:
+A Probs object containing probabilities of each class for classification task. The labels are from [COCO](https://docs.ultralytics.com/datasets/detect/coco/):  
 5 - bus  
 0 - person  
 #### obb  
-An OBB object containing oriented bounding boxes.  
+An OBB object containing oriented bounding boxes. Must use a model that provides OBB support.    
 #### names
 The labels used in Common Object in Context, [COCO](https://docs.ultralytics.com/datasets/detect/coco/), to classify the images. Note that the index starts at zero.  
 {0: 'person', ... 79: 'toothbrush'}    
